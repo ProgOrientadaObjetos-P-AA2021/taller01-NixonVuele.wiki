@@ -6,6 +6,7 @@ El Lenguaje Unificado de Modelado o UML (“Unified Modeling Language”) es un 
 A día de hoy, en la versión 2.5.1 de UML, existen dos clasificaciones de diagramas: 
 * Los diagramas estructurales:
 * Los diagramas de comportamiento:
+
 **Todos los diagramas UML están contenidos en esta clasificación:**
 ![](https://diagramasuml.com/wp-content/uploads/2018/08/clasificacion-diagramas-1.png)
 ## Diagramas estructurales
